@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms pegasux_reentrancy_blocked
+#print axioms pegasux_underpaid_rejected
+#print axioms pegasux_zero_owner_rejected
+#print axioms pegasux_mint_preserves_cap
+#print axioms pegasux_mint_conserves_supply_diff
+end LeanVerify
